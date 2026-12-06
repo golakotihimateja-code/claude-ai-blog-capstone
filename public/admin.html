@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Post · AI Blog</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">AI Blog</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="admin.html" aria-current="page">New Post</a>
+    </nav>
+  </header>
+  <main class="container narrow">
+    <h1>Create a post</h1>
+    <form id="post-form" novalidate>
+      <div class="field">
+        <label for="title">Title</label>
+        <input id="title" name="title" type="text" maxlength="150" required aria-describedby="title-error">
+        <p class="field-error" id="title-error"></p>
+      </div>
+
+      <div class="field">
+        <label for="author">Author</label>
+        <input id="author" name="author" type="text" maxlength="80" required aria-describedby="author-error">
+        <p class="field-error" id="author-error"></p>
+      </div>
+
+      <div class="field">
+        <label for="content">Content</label>
+        <textarea id="content" name="content" rows="10" maxlength="20000" required aria-describedby="content-error"></textarea>
+        <p class="field-error" id="content-error"></p>
+      </div>
+
+      <div class="field">
+        <div class="field-head">
+          <label for="summary">Summary <span class="optional">(optional)</span></label>
+          <button type="button" id="generate-btn" class="btn" disabled>Generate Summary</button>
+        </div>
+        <textarea id="summary" name="summary" rows="4" maxlength="600" aria-describedby="summary-error"></textarea>
+        <p class="field-error" id="summary-error"></p>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+
+      <button type="submit" id="publish-btn" class="btn btn-primary">Publish</button>
+    </form>
+  </main>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

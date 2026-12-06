@@ -1,0 +1,17 @@
+{
+  "name": "ai-blog-capstone",
+  "version": "1.0.0",
+  "description": "Mini AI blog: Express backend, vanilla JavaScript frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
