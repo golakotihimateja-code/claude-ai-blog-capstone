@@ -1,0 +1,26 @@
+[
+  {
+    "id": "3f6c1a52-8b7e-4d21-9a3c-0e5b6d7f8a01",
+    "title": "Why Small Teams Ship Faster",
+    "author": "Ada Lovelace",
+    "content": "Small teams communicate with less overhead. Every extra person adds a new communication path, and those paths slow decisions down. A team of five can settle a design question in a hallway conversation. A team of fifty needs a meeting, a document and a review cycle.\n\nSmall teams also own their outcomes. When only a few people are responsible for a feature, nobody can assume that someone else will handle the hard parts. Ownership leads to care, and care leads to quality.\n\nFinally, small teams make reversible decisions quickly. They try an idea, measure the result and move on if it fails. Speed comes from short feedback loops rather than from typing faster.",
+    "summary": "Small teams communicate with less overhead. Small teams also own their outcomes. Finally, small teams make reversible decisions quickly.",
+    "createdAt": "2026-11-20T09:15:00.000Z"
+  },
+  {
+    "id": "9d2e4b67-1c3a-4f58-8e90-7a6b5c4d3e02",
+    "title": "A Gentle Introduction to Extractive Summaries",
+    "author": "Grace Hopper",
+    "content": "An extractive summary is built by selecting sentences that already exist in the source text. Nothing is rewritten and nothing is invented. The summarizer scores each sentence by how many frequent, meaningful words it contains. Sentences with the highest scores are kept and shown in their original order.\n\nThis approach is fast, predictable and works offline. It cannot paraphrase, so the result can feel choppy compared with a summary written by a person or a large language model. For many short articles it is still good enough to give readers a quick preview.",
+    "summary": "An extractive summary is built by selecting sentences that already exist in the source text. The summarizer scores each sentence by how many frequent, meaningful words it contains.",
+    "createdAt": "2026-11-27T14:30:00.000Z"
+  },
+  {
+    "id": "c7a8b9d0-2e4f-4a6b-b1c2-d3e4f5a6b703",
+    "title": "Designing for the Small Screen",
+    "author": "Margaret Hamilton",
+    "content": "Mobile-first design starts with the narrowest layout and adds complexity as space allows. A single column keeps reading order obvious. Large tap targets make controls easy to hit with a thumb.\n\nOn wider screens the same content can flow into a grid. The markup does not change; only the CSS does. This keeps pages simple, accessible and fast on every device.",
+    "summary": "",
+    "createdAt": "2026-12-03T08:00:00.000Z"
+  }
+]
